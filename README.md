@@ -4,4 +4,4 @@ sebuah aplikasi login
 ALur:
 1.masukan email pass
 2.validasi
-3.menampilkan beranda
+3.menampilkan home
