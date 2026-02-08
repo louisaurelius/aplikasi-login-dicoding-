@@ -1,7 +1,9 @@
 # aplikasi-login-dicoding-
 sebuah aplikasi login
 
-ALur:
-1.masukan email pass
-2.validasi
-3.menampilkan home
+Alur Fitur Login:
+1. Memasukkan nama, email, dan password
+2. Memvalidasi masukan.
+3. Memvalidasi pengguna dengan deteksi wajah.
+4. Memasukkan nama ibu untuk validasi.
+5. Menampilkan halaman home.
